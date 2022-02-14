@@ -1,5 +1,8 @@
 # Description du client
 
+Association à but non lucratif française. Représenté par Alexis Courtin. Créée en janvier 2021. L'association a pour but d'encadrer des joueurs et des équipes du jeu _League of Legends_, de proposer à ses différents membres des matchs contres les autres équipes de l'association et ces affrontements sont commentés et diffusés en direct sur la plateforme de streaming _Twitch_. L'association est dirigé par le président Alexis Courtin, et est organisée et gérée par une administration de 9 membres. A l'heure actuelle, l'organisation et la communication ne se fait que sur un serveur _Discord_, et différents fichiers _Google Sheets_, utilisés pour documenter les informations sur les différents membres.
+A noter que l'adhésion à l'association est totalement gratuite.
+
 # Persona (cible)
 
 ![image](https://user-images.githubusercontent.com/64195967/153849231-6badafd3-ff1e-4a6e-8c3d-b1c7572aa343.png)
