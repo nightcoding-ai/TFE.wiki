@@ -18,32 +18,4 @@ L'utilisateur non connecté aussi nommé par visiteur, pourra naviguer et voir l
 
 # User Stories (classé selon le business value).
 
-## User Story 1 : En tant que visiteur je souhaite pouvoir me créer un profil afin de rejoindre l'association.
-
-### User Story 1.1 : En tant que visiteur je souhaite pouvoir me créer un profil. 
-
-### User Story 1.2 : En tant que visiteur je souhaite pouvoir me choisir un pseudonyme.
-
-### User Story 1.3 : En tant que visiteur je souhaite pouvoir mettre une image de profil.
-
-### User Story 1.4 : En tant que visiteur je souhaite pouvoir choisir mon rang sur _League Of Legends_.
-
-### User Story 1.5 : En tant que visiteur je souhaite pouvoir choisir mon rôle sur _League Of Legends_.
-
-### User Story 1.6 : En tant que visiteur je souhaite pouvoir choisir un mot de passe.
-
-## User Story 2 : En tant que membre je souhaite pouvoir créer ma propre équipe afin de pouvoir participer aux tournois organisés par l'association.
-
-### User Story 2.1 : En tant que membre je souhaite pouvoir créer ma propre équipe.
-
-### User Story 2.2 : En tant que capitaine, je souhaite pouvoir choisir le nom de mon équipe.
-
-### User Story 2.3: En tant que capitaine je souhaite pouvoir mettre une image de profil pour l'équipe.
-
-### User Story 2.4: En tant que capitaine je souhaite pouvoir choisir une abréviation pour le nom de mon équipe.
-
-## User Story 3 : En tant que capitaine je souhaite pouvoir ajouter des membres de mon équipe afin de compléter celle-ci et participer aux tournois organisés par l'association. 
-
-### User Story 3.1 : En tant que capitaine je souhaite pouvoir ajouter des membres dans mon équipe
-
-### User Story 3.
+## En tant qu'utilisateur non-connecté (visiteur) je souhaite pouvoir avoir accès à la liste des équipes afin de voir quels joueurs sont inscrits dans l'association
