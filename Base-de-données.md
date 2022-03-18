@@ -4,4 +4,4 @@ PostgreSQL est un système de gestion de base de données relationnelle et objet
 
 # ERD (Entity Relationship Diagram)
 
-
+![ERD](https://github.com/nightcoding-ai/TFE/blob/dev/wiki_img/ERD.png)
