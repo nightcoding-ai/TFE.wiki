@@ -25,34 +25,76 @@ L'utilisateur non connecté aussi nommé par visiteur, pourra naviguer et voir l
 
 1.B As a user, I want to be able to see the profile of a single team.
 
+---
+
 ### 2. As a connected user, I want to create my own team so I can recruit my players.
+
+---
+
 
 ### 3. As a connected user and member of a team, I want to see my team profil so I can see the details of it.
 
+---
+
+
 ### 4. As a team captain, I want to be able to add player to my team so I can complete it.
+
+---
+
 
 ### 5. As a team captain, I want to be able to kick a player of my team so I can have a free place for another player.
 
+---
+
+
 ### 6. As a connected user, I want to be able to ask to join a team which is not full so I can be in a team.
+
+---
+
 
 ### 7. As a team captain, I want to be able to accept or refuse a join request from a player so I can decide if he/she can join my team.
 
+---
+
+
 ### 8. As a team captain, I want to be able to transfer my captain role to another player of the team so I will not be the official captain anymore.
+
 
 8.A As a team captain, I want to be able to transfer my captain role to another player before leaving the team.
 
 8.B As a team captain, I want to be able to transfer my captain role to another player of the team so I will not be the official captain anymore.
 
+---
+
+
 ### 9. As an administrator, I want to be able to create a tournament so I can organize it.
+
+---
+
 
 ### 10. As a connected user, I want to be able to change my profile informations so I can show to others users that i changed my profile informations.
 
+---
+
+
 ### 11. As a team captain, I want to inscribe my team to a tournament.
+
+---
+
 
 ### 12. As an administrator, I want to be able to close tournament inscriptions so I can start the tournament.
 
+---
+
+
 ### 13. As an administrator, I want to be to set the match details so I can configure it.
 
+---
+
+
 ### 14. As an administrator, I want to put the result of a match so the tournament can keep going on.
+
+---
+
 
 Lien GITHUB pour suivre l'avancée : https://trello.com/b/o5iTWyJZ/tfe-la-taverne-de-la-league
