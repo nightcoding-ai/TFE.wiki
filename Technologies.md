@@ -8,7 +8,7 @@ Python
 
 ### NodeJS
 
-![image](https://teqnation.com/wp-content/uploads/2020/10/node-js-736399_960_720.png)
+![image](https://nodejs.org/static/images/logo-hexagon-card.png)
 
 | Architecture | Vitesse | Extensibilité | Librairies | Cas d'utilisation | Communauté | Popularité | Facilité d'apprentissage |
 |--------------|---------|---------------|------------|-------------------|------------|------------|--------------------------|
@@ -69,5 +69,21 @@ Python
 ### Fastify
 
 ![image](https://www.fastify.io/images/fastify-logo-inverted.2180cc6b1919d47a.png)
+
+---
+
+# FRONTEND
+
+## Comparaison des technologies de développement
+
+### Angular.js
+
+---
+
+### React.js
+
+---
+
+### Vue.js
 
 ---
