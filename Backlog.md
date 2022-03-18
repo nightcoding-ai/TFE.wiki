@@ -4,7 +4,7 @@
 
 L'administrateur est l'utilisateur qui pourra effectuer TOUTES les manipulations sur les utilisateurs, c'est-à-dire, créée un utilisateur, modifier un utilisateur, voir l'ensemble des utilisateurs ou encore supprimer un utilisateur. Il pourra cependant utiliser aussi l'application web comme un utilisateur lambda.
 
-### Le capitaine
+### Le capitaine d'équipe
 
 Le capitaine est un utilisateur qui est connecté et qui a créée sa propre équipe, il aura alors les droits de modifier son équipe en ajoutant ou retirant des joueurs, et sera le seul de l'équipe a pouvoir supprimer l'équipe et passer le droit de capitaine à un autre de ses joueurs.
 
