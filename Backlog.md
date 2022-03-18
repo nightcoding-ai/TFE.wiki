@@ -19,7 +19,7 @@ L'utilisateur non connecté aussi nommé par visiteur, pourra naviguer et voir l
 # User Stories
 (classé selon le business value, par convention, celles-ci sont exprimées en Anglais)
 
-### 1. As a user, I want to be able to see the team list and the profil of the team so I can find them more easily.
+### 1. As a user, I want to be able to see the team list and the profile of the team so I can find them more easily.
 
 1.A As a user, I want to be able to see the team list.
 
