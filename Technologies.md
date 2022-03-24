@@ -50,27 +50,16 @@ Python
 
 ![image](https://d33wubrfki0l68.cloudfront.net/e937e774cbbe23635999615ad5d7732decad182a/26072/logo-small.ede75a6b.svg)
 
+| Architecture | Vitesse | Extensibilité | Librairies | Cas d'utilisation | Communauté | Popularité | Facilité d'apprentissage |
+|--------------|---------|---------------|------------|-------------------|------------|------------|--------------------------|
+| Son architecture de codage  est rapide, simple et robuste s’harmonise bien avec la technologie Node.js. Il dispose d’une interface d’application plus fiable avec des demandes client-serveur mieux organisées et des interactions transparentes avec les utilisateurs. | Très rapide pour les requêtes client-serveur. | NestJS demande peu de ressource et peut donc être implémenté rapidemment via un fichier Docker| Aucune | NestJS est fait pour le développement d'application de façon rapide et minimaliste et ne compte que quelques lignes de code pour lancer le serveur de développement et la connexion à une possible base de données. | Il est le framework qui se base sur Express . Donc sa communauté devient de plus en plus grande.  | Il évolue, commence à conquérir le coeur de plus en plus de développeur | L'apprendre est très facile car NestJS est simple d'utilisation et ne requière qu'une bonne connaissance du langage Typescript. |
 
 
----
-
-### NextJS
-
-![image](https://miro.medium.com/max/1000/1*htbUdWgFQ3a94PMEvBr_hQ.png)
 
 ---
 
-### NuxtJS
 
-![image](https://upload.wikimedia.org/wikipedia/commons/4/45/NuxtJS_Logo.png)
 
----
-
-### Fastify
-
-![image](https://www.fastify.io/images/fastify-logo-inverted.2180cc6b1919d47a.png)
-
----
 
 # FRONTEND
 
