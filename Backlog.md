@@ -97,4 +97,4 @@ L'utilisateur non connecté aussi nommé par visiteur, pourra naviguer et voir l
 ---
 
 
-## Lien GITHUB pour suivre l'avancée : https://trello.com/b/o5iTWyJZ/tfe-la-taverne-de-la-league
+## Lien TRELLO pour suivre l'avancée : https://trello.com/b/o5iTWyJZ/tfe-la-taverne-de-la-league
