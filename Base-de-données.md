@@ -8,6 +8,7 @@
 
 
 
-# POSTGRESQL
+# Choix du SGBD : PostgreSQL
 
-PostgreSQL est un système de gestion de base de données relationnelle et objet (SGBDRO). C'est un outil libre disponible selon les termes d'une licence de type BSD. (Source : https://fr.wikipedia.org/wiki/PostgreSQL).
+Ce système de gestion de base de données partage sa popularité avec MySQL. Il s'agit d'un SGBD relationnel orienté objet, où les objets définis par l'utilisateur et les approches de table sont combinés pour créer des structures de données plus complexes. En plus de cela, PostgreSQL présente de nombreuses similitudes avec MySQL. Il vise à renforcer les normes de conformité et d'extensibilité. Par conséquent, il peut traiter n'importe quelle charge de travail, aussi bien pour les produits à machine unique que pour les applications complexes. Détenu et développé par PostgreSQL Global Development Group, il reste toujours entièrement open source. Ce SGBD est disponible pour une utilisation avec des systèmes de plate-forme tels que Microsoft, iOS, Android et bien d'autres.
+
