@@ -2,11 +2,11 @@
 
 # ERD (Entity Relationship Diagram)
 
-![ERD](https://github.com/nightcoding-ai/TFE/blob/dev/wiki_img/ERD.png)
+
 
 # RD ( Relationnal Diagram)
 
-![RD](https://github.com/nightcoding-ai/TFE/blob/dev/wiki_img/)
+
 
 # POSTGRESQL
 
